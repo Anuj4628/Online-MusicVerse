@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark-100 text-light-100;
+  }
+}
+
+@layer components {
+  /* Scrollbar styling for dark theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #0a0a0c;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-dark-400 rounded-full border border-dark-100;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-primary;
+  }
+
+  /* Glassmorphism utility */
+  .glass-panel {
+    @apply bg-dark-200/60 backdrop-blur-xl border border-white/10 shadow-lg;
+  }
+  
+  /* Cyber UI utilities */
+  .cyber-border {
+    @apply border border-white/5 hover:border-primary/50 transition-colors duration-300;
+  }
+
+  /* Form inputs */
+  .input-field {
+    @apply w-full bg-dark-300 text-light-100 border border-white/5 rounded-lg px-4 py-3 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none transition-all duration-300 placeholder:text-light-200/50;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply bg-primary text-white font-bold px-6 py-2.5 rounded-full transition-all duration-300 tracking-wide;
+  }
+  .btn-primary:hover {
+    @apply shadow-neon -translate-y-0.5;
+  }
+  .btn-primary:active {
+    @apply scale-95;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent text-secondary border border-secondary font-bold px-6 py-2.5 rounded-full transition-all duration-300 tracking-wide;
+  }
+  .btn-secondary:hover {
+    @apply bg-secondary/10 shadow-neon-cyan -translate-y-0.5;
+  }
+  .btn-secondary:active {
+    @apply scale-95;
+  }
+}

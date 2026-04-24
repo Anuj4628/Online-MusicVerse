@@ -1,0 +1,6 @@
+SRV Nodes:
+ac-tvtr1ci-shard-00-01.4xzud86.mongodb.net:27017
+ac-tvtr1ci-shard-00-02.4xzud86.mongodb.net:27017
+ac-tvtr1ci-shard-00-00.4xzud86.mongodb.net:27017
+TXT Records:
+authSource=admin&replicaSet=atlas-oqxuat-shard-0
